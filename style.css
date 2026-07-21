@@ -11,7 +11,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Header & Navbar */
 .navbar {
     background: linear-gradient(90deg, #0052CC 0%, #0066FF 100%);
     padding: 15px 0;
@@ -106,7 +105,6 @@ body {
     background: #003ba3;
 }
 
-/* Hero Section */
 .hero {
     background: url('assets/banner.png') center/cover no-repeat;
     min-height: 650px;
@@ -188,7 +186,6 @@ body {
     background: #003ba3;
 }
 
-/* Services Section */
 .services {
     position: relative;
     z-index: 10;
@@ -205,7 +202,6 @@ body {
     gap: 30px;
 }
 
-/* Service Card */
 .service-card {
     background: #ffffff;
     padding: 42px 35px 38px 35px;
@@ -281,7 +277,6 @@ body {
     opacity: 0;
 }
 
-/* Responsive Design */
 @media (max-width: 1024px) {
     .services-container {
         grid-template-columns: repeat(2, 1fr);
